@@ -1249,7 +1249,10 @@ QUERY_BOUNDARY_COMMON_REFERENCE_COUNT_CHECKS = [
         # as-written nominal reference. Removal condition remains #8225
         # narrowing these common-barrel calls behind a dedicated diagnostic
         # source-display query.
-        3213,
+        #
+        # Ratcheted 3213→3198 after the live current-main count dropped and
+        # the no-slack guard caught the stale cap.
+        3198,
     ),
 ]
 
